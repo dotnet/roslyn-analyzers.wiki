@@ -21,34 +21,36 @@ Place your cursor in the span of the squiggle/dotted line and press `Ctrl+.` to 
 * **Error** – rule violations at this severity level will be adorned with a red, squiggly line and will appear as “Errors” in the Error List and red boxes in the scroll bar. 
  
 ## FAQ
-* Why am I only seeing rule violations in open files rather than my entire solution?
+* **Why am I only seeing rule violations in open files rather than my entire solution?**
 
 This is because “Full Solution Analysis” is off by default. To turn on live code analysis for your entire solution, go to Tools>Options>Text Editor> [C# | Basic] > Advanced > Enable full solution analysis.
 
-* Do I need a .ruleset file in every project?
+* **Do I need a .ruleset file in every project?**
 
 Yes. Ruleset files work on a per-project basis. When we move to EditorConfig, the configuration file will apply at the directory-level.
 
-* How do I report issues/bugs I find? How do I report a false-positive?
+* **How do I report issues/bugs I find? How do I report a false-positive?**
 
 Please file any issues/bugs on our GitHub repository dotnet/roslyn-analyzers.
 
-* Does this work with EditorConfig?
+* **Does this work with EditorConfig?**
 
 Not yet. The plan is to use EditorConfig going forward rather than .ruleset files.
 
-* What is the difference between this extension and the NuGet package? How do I get the NuGet package?
+* **What is the difference between this extension and the NuGet package? How do I get the NuGet package?**
 
 There is no difference in the rules, just in how they function. An extension applies at the solution-level while a NuGet works at the project-level. Also, if you have a NuGet package installed, rule violations at the Error severity level will break your build. 
 
 You can get the NuGet package for these rules on NuGet.org.
 
-* Can I contribute analyzers and fixers to this repo?
+* **Can I contribute analyzers and fixers to this repo?**
 
 YES! Create an issue with the rule/fix you want to contribute and we’ll help you get started.
 
-* Why am I not seeing errors when I build on the command-line?
+* **Why am I not seeing errors when I build on the command-line?**
 
 Extensions cannot affect your build. To have these rules enforced on your command-line or CI builds, please install our equivalent NuGet package on NuGet.org.
 
+* **I'm seeing too many errors at different severities than I had configured? What's happening?**
 
+You may have both the NuGet package and the Extension for Microsoft Code Analysis installed. Right now, this is a known issue and we have a design to fix this scenario.
