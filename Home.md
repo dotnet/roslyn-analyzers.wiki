@@ -8,14 +8,14 @@ You can download the FXCop live code analyzers as a [NuGet package](https://www.
 Place your cursor in the span of the squiggle/dotted line and press `Ctrl+.` to trigger the lightbulb menu. From the lightbulb, you will see all available quick actions.
 > Note: not all 100 code analysis rules in this extension have fixes associated with them.
 
-<img src="https://github.com/dotnet/roslyn-analyzers/blob/master/docs/MakeStatic.PNG">
+<img src="https://github.com/dotnet/roslyn-analyzers/blob/main/docs/MakeStatic.PNG">
 
 ## Configure a Rule (Enable, Disable, Suppress, Baseline)
 * **Configure a rule on/off and change severity** – in the Solution Explorer, navigate to the "References" node under your project. Right-click on the Analyzers sub-node and select "Open Active Rule Set". Using the GUI, you can set the severity of any rule to "None", "Info", "Warning", or "Error". Note: If you have a .NET Core project, you must manually add a file name “ProjectName.ruleset”. 
 * **Suppress a rule** – place your cursor inside the span of the squiggle and press “Ctrl+.” to trigger the lightbulb menu. From there you should see the option to Suppress in file (via #pragma) or via a global Suppression file. Alternatively, you can go to the Error List and right-click to suppress. 
 * **Bulk-suppression / Baselining** – To suppress all active issues, you can select all issues in the Error List, right-click, and navigate to “Suppress” or you can right-click on your project in the Solution Explorer and navigate to Analyze > Run Code Analysis and Suppress Active Issues. 
 
-<img src = "https://github.com/dotnet/roslyn-analyzers/blob/master/docs/SuppressErrorList.PNG">
+<img src = "https://github.com/dotnet/roslyn-analyzers/blob/main/docs/SuppressErrorList.PNG">
 
 ## Severity Levels for Analyzers
 * **None** – rule violations at this severity level will not have a visual adornment in the editor nor appear in the Error List/scroll bar.
